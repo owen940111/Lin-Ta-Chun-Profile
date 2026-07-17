@@ -1,0 +1,73 @@
+h1 {
+    color: white;
+    font-size: 120%;
+    font-weight: bold;
+    background-color: rgb(43, 167, 255);
+    text-align: center;
+    padding: 10px;
+}
+
+p.big {
+    color: black;
+    font-size: 110%;
+    font-weight: bold;
+    background-color: rgb(78, 240, 237);
+    text-align: center;
+    padding: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 2.5fr 2fr;
+    gap: 5px;
+}
+.box {
+    background-color: rgb(188, 188, 188);
+    padding: 10px;
+}
+
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+
+a:visited {
+    color: yellow;
+}
+
+a:hover {
+    color: red;
+    font-weight: bold;
+}
+
+a:active {
+    color: pink;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    border: 3px solid rgb(78, 240, 237);
+    text-align: left;
+    vertical-align: top;
+    color: white
+}
+
+td {
+    background-color: #235789;
+}
+
+th {
+    background-color: #235789;
+}
+
+
