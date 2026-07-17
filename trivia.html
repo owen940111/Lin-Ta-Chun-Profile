@@ -1,0 +1,73 @@
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Lin Ta Chun Profile</h1>
+
+    <p class="big">
+        <a href="index.html">HOME</a> | <a href="portfolio.html">PORTFOLIO</a> | <a href="trivia.html">TRIVIA</a>
+    </p>
+
+    <div class="grid">
+        <div class="box">
+            <h3>Useful Links</h3>
+                <ul style="padding-left: 20px;">
+                    <li><a href="https://www.ritsumei.ac.jp" target="_blank">RitsumeikanUniversity</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Wikipedia" target="_blank">Wikipedia</a></li>
+                    <li><a href="http://www.google.com" target="_blank">Google</a></li>
+                </ul>
+        </div>
+
+        <div class="box">
+            <h2>Number Guessing Game!</h2>
+            <p>
+                I am thinking of a number from 1 to 10.
+            </p>
+
+            <form>
+                <label>
+                    Enter your answer:
+                </label>
+
+                <input type="number" id="guess" min="1" max="10">
+                <br>
+                <button type="button" id="check-button">
+                    Check Answer
+                </button>
+                
+                <button type="button" id="answer-button">
+                    Show Answer
+                </button>
+                
+                <button type="reset" id="reset-button">
+                    Reset
+                </button>
+                <br>
+                <label for="result">
+                    Result:
+                </label>
+
+                <textarea id="result" rows="5" readonly></textarea>
+            </form>
+        </div>
+
+        <div class="box">
+            <h3>Contact me</h3>
+            <form>
+                Gender:
+                    <input type="radio" name="gender" value="male">Male
+                    <input type="radio" name="gender" value="female">Female<br>
+                Name:<input name="name" type="text" required size="10"><br>
+                Email:<input name="email" type="email" required size="10"><br>
+                Age:<input name="age" type="number" required size="10"><br>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <h1>Created July 14 2026 <br><a href="https://www.linkedin.com/in/ta-chun-lin-855236295" target="_blank">LinkedIn</a></h1>
+
+</body>
+</html>
